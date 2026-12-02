@@ -529,3 +529,19 @@ Potential future improvements include:
 
 - GitHub: https://github.com/hrittijab
 - LinkedIn: https://www.linkedin.com/in/hrittija/
+
+## Contributing
+
+Contributions to SecureOps are welcome!
+
+Whether you are interested in Java, Python, cybersecurity, machine learning, testing, or infrastructure, there are opportunities to contribute.
+
+- [Browse open issues](https://github.com/hrittijab/SecureOps/issues)
+- [Find beginner-friendly issues](https://github.com/hrittijab/SecureOps/labels/good%20first%20issue)
+- [Contribution Guidelines](CONTRIBUTING.md)
+- [Security Policy](SECURITY.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+
+## License
+
+SecureOps is licensed under the [Apache License 2.0](LICENSE).
