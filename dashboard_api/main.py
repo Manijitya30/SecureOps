@@ -21,6 +21,28 @@ app = FastAPI(
 )
 
 
+def validate_records(report):
+    for section in ("incidents", "investigations", "responses"):
+        records = report.get(section, [])
+
+        if not isinstance(records, list):
+            raise HTTPException(
+                status_code=503,
+                detail="Invalid security report",
+            )
+
+        for record in records:
+            if (
+                not isinstance(record, dict)
+                or not isinstance(record.get("incident_id"), str)
+                or not record["incident_id"]
+            ):
+                raise HTTPException(
+                    status_code=503,
+                    detail="Invalid security report",
+                )
+
+
 def load_report():
     if not REPORT_PATH.is_file():
         raise HTTPException(
@@ -42,6 +64,8 @@ def load_report():
             status_code=503,
             detail="Invalid security report",
         )
+
+    validate_records(report)
 
     return report
 
